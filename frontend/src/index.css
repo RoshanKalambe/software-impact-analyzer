@@ -1,0 +1,50 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import '@fontsource/jetbrains-mono/600.css';
+
+:root {
+  --bg: #101827;
+  --sidebar: #0b1220;
+  --panel: #17243a;
+  --panel-secondary: #1e2d45;
+  --panel-hover: #24344f;
+  --border: #2b3a50;
+  --accent: #a7c7e7;
+  --accent-hover: #8fb8df;
+  --accent-ink: #0b1220;
+  --teal: #f4c542;
+  --text: #f8fafc;
+  --text-muted: #b8c5d6;
+  --text-dim: #8493a8;
+
+  --low: #22c55e;
+  --medium: #eab308;
+  --high: #f97316;
+  --critical: #ef4444;
+  --info: #a7c7e7;
+
+  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root { min-height: 100vh; }
